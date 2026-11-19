@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#071d66">
+<title>iCard by I-SOFTZONE | Digital Business Card</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="bg-orb orb-a"></div><div class="bg-orb orb-b"></div>
+<header class="site-header wrap">
+  <a class="brand" href="#home" aria-label="iCard home"><span class="brand-mark">i</span><span><b>iCard</b><small>by I-SOFTZONE</small></span></a>
+  <p class="brand-promise">Your <b>Digital Identity.</b><br>Your <b>Business Showcase.</b><br>Your <b>Networking Hub.</b></p>
+  <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+  <nav id="mainNav"><a href="#features">Features</a><a href="#profile">Digital Card</a><a href="#products">Showcase</a><a href="#register" class="nav-cta">Register Free</a></nav>
+</header>
+<main id="home" class="wrap">
+<section class="hero">
+  <div class="hero-copy">
+    <div class="eyebrow"><span></span> YOUR BUSINESS, ONE SMART CARD</div>
+    <h1>Create Your Digital Business Card on iCard <strong>Absolutely <em>FREE!</em></strong></h1>
+    <p class="hero-desc">Showcase Your Business, Generate Leads, Manage Contacts &amp; Grow Your Network <b>— All in One Platform!</b></p>
+    <a class="button yellow" href="#register"><span>♟+</span><span>Register Now<br><small>for FREE!</small></span><b>↗</b></a>
+    <div class="qr-area"><div class="qr-frame"><img src="assets/poster-qr-crop.png" alt="QR code shown in the original iCard poster"></div><div><b>Scan to explore iCard</b><small>Open your digital business card</small></div></div>
+  </div>
+  <div class="phone-stage">
+    <div class="platform"></div>
+    <div class="phone">
+      <div class="notch"></div>
+      <div class="phone-screen">
+        <div class="phone-brand"><span class="mini-mark">i</span><b>iCard<small>by I-SOFTZONE</small></b><button id="shareBtn" aria-label="Share profile">↗</button></div>
+        <section class="profile" id="profile">
+          <img class="portrait" src="assets/pranay-gupta-portrait.png" alt="Portrait shown in the source poster">
+          <h2>Pranay Gupta <span class="verified">✓</span></h2>
+          <p>Founder &amp; CEO</p><small>I-SOFTZONE</small>
+        </section>
+        <div class="quick-actions">
+          <a href="tel:+910000000000"><i class="call">☎</i><small>Call</small></a>
+          <a href="https://wa.me/" target="_blank" rel="noreferrer"><i class="whatsapp">◉</i><small>WhatsApp</small></a>
+          <a href="mailto:hello@example.com"><i class="email">✉</i><small>Email</small></a>
+          <a href="#products"><i class="web">◎</i><small>Website</small></a>
+          <button id="saveContact"><i class="save">♟+</i><small>Save Contact</small></button>
+        </div>
+        <section class="phone-products" id="products">
+          <div class="section-heading"><b>Products &amp; Services</b><a href="#features">View All ›</a></div>
+          <div class="product-grid">
+            <article class="product"><div class="product-art tech"><span>▣</span></div><b>IT &amp; Technology<br>Solutions</b></article>
+            <article class="product"><div class="product-art realty"><span>⌂</span></div><b>Real Estate<br>&amp; Property</b></article>
+            <article class="product"><div class="product-art events"><span>✦</span></div><b>Event<br>Management</b></article>
+          </div><div class="dots"><i></i><i></i><i></i></div>
+        </section>
+        <div class="phone-bottom">Your Digital Identity · Your Network</div>
+      </div>
+    </div>
+  </div>
+  <aside class="benefit-list">
+    <article><span>▱</span><b>Showcase<br>Your Products<br>&amp; Services</b></article>
+    <article><span>♧</span><b>Collect<br>Business Leads<br>&amp; Enquiries</b></article>
+    <article><span>▣</span><b>Manage Leads<br>with CRM</b></article>
+    <article><span>▥</span><b>Track Profile<br>Views &amp; Insights</b></article>
+    <article><span>♧</span><b>Get Business<br>Referrals &amp;<br>Networking</b></article>
+    <article class="community"><span>♟♟</span><b>Join the<br>iCard Business<br>Community</b></article>
+  </aside>
+</section>
+<section class="features" id="features">
+  <div class="feature"><span>∞</span><b>Lifetime<br>Free Plan</b></div>
+  <div class="feature"><span>▦</span><b>Dynamic<br>QR Code</b></div>
+  <div class="feature"><span>▤</span><b>Save Contact<br>(VCF)</b></div>
+  <div class="feature"><span>ϟ</span><b>Quick<br>&amp; Easy Setup</b></div>
+  <div class="feature"><span>♢</span><b>Trusted &amp;<br>Professional</b></div>
+</section>
+<section class="register-section" id="register">
+  <div><p class="eyebrow">START BUILDING YOUR DIGITAL IDENTITY</p><h2>One card. <em>More connections.</em></h2><p>Create a professional digital business card and make it easier for people to connect with your business.</p></div>
+  <form id="registerForm">
+    <label>Your name<input name="name" placeholder="Enter your name" required></label>
+    <label>Business / Company<input name="business" placeholder="Business name" required></label>
+    <label>Email address<input type="email" name="email" placeholder="you@example.com" required></label>
+    <button class="button yellow" type="submit">Register for FREE <span>→</span></button>
+    <p class="form-note" id="formNote">Demo form — no data is sent to a server.</p>
+  </form>
+</section>
+<footer><span>© iCard by I-SOFTZONE · Digital Identity. Business Showcase. Networking Hub.</span><a href="#home">Back to top ↑</a></footer>
+</main>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body></html>
